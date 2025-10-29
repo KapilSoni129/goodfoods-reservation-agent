@@ -1,0 +1,51 @@
+id,name,location,cuisine,seating_capacity,rating
+1,GoodFoods South Delhi,South Delhi,Indian,60,4.5
+2,GoodFoods West Delhi,West Delhi,Indian,50,4.2
+3,GoodFoods Hauz Khas,South Delhi,Indian,80,4.7
+4,GoodFoods Indore Center,Indore,Indian,45,4.1
+5,GoodFoods MG Road,Indore,Indian,70,4.4
+6,GoodFoods Connaught Place,New Delhi,Indian,100,4.8
+7,GoodFoods CyberHub,Gurgaon,Indian,90,4.6
+8,GoodFoods Bandra,Mumbai,Indian,120,4.7
+9,GoodFoods Powai,Mumbai,Indian,85,4.3
+10,GoodFoods Andheri West,Mumbai,Indian,65,4.0
+11,GoodFoods Koramangala,Bangalore,Indian,75,4.4
+12,GoodFoods Whitefield,Bangalore,Indian,55,4.2
+13,GoodFoods BTM,Bangalore,Indian,60,4.3
+14,GoodFoods Salt Lake,Kolkatta,Indian,50,4.2
+15,GoodFoods Topsia,Kolkatta,Indian,40,4.0
+16,GoodFoods Park Street,Kolkatta,Indian,70,4.5
+17,GoodFoods Shanti Nagar,Delhi,Indian,80,4.6
+18,GoodFoods Jayanagar,Bangalore,Indian,65,4.1
+19,GoodFoods Vasant Kunj,Delhi,Indian,55,4.4
+20,GoodFoods Rajouri Garden,West Delhi,Indian,48,4.0
+21,GoodFoods Little India,Chennai,Indian,90,4.5
+22,GoodFoods T Nagar,Chennai,Indian,60,4.3
+23,GoodFoods Velachery,Chennai,Indian,50,4.1
+24,GoodFoods Indiranagar,Bangalore,Indian,95,4.7
+25,GoodFoods P K Road,Indore,Indian,40,3.9
+26,GoodFoods Beach Road,Kochi,Indian,70,4.4
+27,GoodFoods Fort,Kochi,Indian,45,4.2
+28,GoodFoods Marine Drive,Mumbai,Indian,110,4.8
+29,GoodFoods Dadar,Mumbai,Indian,60,4.0
+30,GoodFoods Andheri East,Mumbai,Indian,50,3.9
+31,GoodFoods JP Nagar,Bangalore,Indian,55,4.2
+32,GoodFoods Banashankari,Bangalore,Indian,65,4.3
+33,GoodFoods Church Street,Bangalore,Indian,80,4.6
+34,GoodFoods MG Road,Bangalore,Indian,70,4.5
+35,GoodFoods Sector 15,Gurgaon,Indian,60,4.1
+36,GoodFoods Sector 29,Gurgaon,Indian,85,4.4
+37,GoodFoods Koregaon Park,Pune,Indian,100,4.7
+38,GoodFoods Viman Nagar,Pune,Indian,50,4.2
+39,GoodFoods Camp,Pune,Indian,55,4.3
+40,GoodFoods Hinjewadi,Pune,Indian,45,4.1
+41,GoodFoods Whitefield Phase 3,Bangalore,Indian,90,4.6
+42,GoodFoods Malleshwaram,Bangalore,Indian,60,4.2
+43,GoodFoods Alkapuri,Baroda,Indian,40,4.0
+44,GoodFoods Old Padra Road,Baroda,Indian,70,4.5
+45,GoodFoods Raipur Road,Ranchi,Indian,50,4.1
+46,GoodFoods Kanke Road,Ranchi,Indian,45,3.9
+47,GoodFoods Gandhi Nagar,Ahmedabad,Indian,55,4.4
+48,GoodFoods Nav Rang Puri,Ahmedabad,Indian,60,4.3
+49,GoodFoods Mahatma Gandhi Rd,Indore,Indian,75,4.6
+50,GoodFoods Airport Road,Indore,Indian,65,4.2
